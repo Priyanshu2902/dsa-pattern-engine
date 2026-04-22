@@ -76,4 +76,6 @@ Target 6 found from index 0 to 2
 
 ## 📸 Sample Output
 
-![Output](assets/output.png)
+![Output][def]
+
+[def]: assets/output.png
